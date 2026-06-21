@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identifikasi Kucing</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <i data-lucide="paw-print"></i>
+        <span>PawMatch AI</span>
+    </div>
+
+    <ul>
+        <li><a href="/">Beranda</a></li>
+        <li><a href="/upload" class="active">Identifikasi</a></li>
+        <li><a href="#">Perawatan</a></li>
+        <li><a href="#">Artikel</a></li>
+    </ul>
+
+    <div class="nav-btn">
+        <a href="/login" class="login">Login</a>
+        <a href="/register" class="signup">Daftar</a>
+    </div>
+</nav>
+
+<div class="upload-container">
+
+    <h1>🐱 Identifikasi Ras Kucing</h1>
+
+    <p>
+        Upload foto kucing untuk mengetahui
+        ras dan rekomendasi perawatannya.
+    </p>
+
+    <form action="/identify"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <div class="preview-box">
+
+            <img id="preview"
+                 src=""
+                 alt="Preview Foto">
+
+        </div>
+
+        <input
+            type="file"
+            id="imageInput"
+            name="image"
+            accept="image/*"
+            required>
+
+        <button type="submit">
+            🔍 Identifikasi Sekarang
+        </button>
+
+    </form>
+
+</div>
+
+<script>
+
+const imageInput = document.getElementById("imageInput");
+const preview = document.getElementById("preview");
+
+imageInput.addEventListener("change", function(){
+
+    const file = this.files[0];
+
+    if(file){
+
+        preview.src = URL.createObjectURL(file);
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

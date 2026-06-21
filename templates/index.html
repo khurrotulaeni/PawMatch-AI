@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Adoption AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+    <div class="logo">
+        <i data-lucide="paw-print"></i>
+        <span>PawMatch AI</span>
+    </div>
+
+    <ul>
+        <li><a href="#" class="active">Beranda</a></li>
+        <li><a href="/upload">Identifikasi</a></li>
+        <li><a href="#">Perawatan</a></li>
+        <li><a href="#">Artikel</a></li>
+    </ul>
+
+    <div class="nav-btn">
+        <a href="/login" class="login">Login</a>
+        <a href="/register" class="signup">Daftar</a>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="hero-text">
+        <h1>
+            Kenali Ras Kucingmu dengan AI,
+            Berikan Perawatan Terbaik untuk Sahabat Berbulumu
+        </h1>
+
+        <p>
+            Temukan ras kucing dengan cepat dan dapatkan
+            panduan perawatan yang sesuai untuk menjaga
+            kesehatan sahabat berbulu Anda.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/upload" class="btn">Mulai Identifikasi</a>
+            <a href="#" class="btn-secondary">Pelajari Perawatan</a>
+        </div>
+    </div>
+
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='img/cat.png') }}" alt="Cat">
+        </div>
+
+    </section>
+
+    <section class="features">
+
+    <div class="card">
+        <div class="card-icon">
+            <i data-lucide="camera"></i>
+        </div>
+
+        <h3>Identifikasi Ras</h3>
+
+        <p>Kenali ras kucing menggunakan AI.</p>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i data-lucide="book-open"></i>
+        </div>
+
+        <h3>Panduan Perawatan</h3>
+
+        <p>Tips merawat kucing</p>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i data-lucide="heart-handshake"></i>
+        </div>
+
+        <h3>Adopsi Kucing</h3>
+
+        <p>Temukan sahabat baru</p>
+    </div>
+
+    <div class="card">
+        <div class="card-icon">
+            <i data-lucide="newspaper"></i>
+        </div>
+
+        <h3>Artikel Edukasi</h3>
+
+        <p>Informasi seputar kucing</p>
+    </div>
+
+</section>
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>
