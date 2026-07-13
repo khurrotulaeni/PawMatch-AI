@@ -1,0 +1,314 @@
+{% extends "base.html" %}
+
+{% block title %}
+Perawatan Kucing - PawMatch AI
+{% endblock %}
+
+{% block content %}
+
+<section class="care-categories">
+
+    <div class="section-header">
+        <h2>Kategori Perawatan</h2>
+        <p>Pilih topik yang ingin kamu pelajari</p>
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <div class="icon-circle">
+                <i data-lucide="utensils"></i>
+            </div>
+
+            <h3>Nutrisi & Makanan</h3>
+
+            <p>
+                Panduan memilih makanan terbaik
+                sesuai usia dan kebutuhan kucing.
+            </p>
+
+            <a href="#nutrisi" class="btn-card">
+                Lihat
+            </a>
+        </div>
+
+        <div class="category-card">
+            <div class="icon-circle">
+                <i data-lucide="bath"></i>
+            </div>
+
+            <h3>Kebersihan & Grooming</h3>
+
+            <p>
+                Tips memandikan, menyisir bulu,
+                dan menjaga kebersihan kucing.
+            </p>
+
+            <a href="#grooming" class="btn-card">
+                Lihat
+            </a>
+        </div>
+
+        <div class="category-card">
+            <div class="icon-circle">
+                <i data-lucide="syringe"></i>
+            </div>
+
+            <h3>Kesehatan & Vaksinasi</h3>
+
+            <p>
+                Jadwal vaksin, vitamin,
+                dan pemeriksaan rutin.
+            </p>
+
+            <a href="#kesehatan" class="btn-card">
+                Lihat
+            </a>
+        </div>
+
+        <div class="category-card">
+            <div class="icon-circle">
+                <i data-lucide="briefcase-medical"></i>
+            </div>
+
+            <h3>Penyakit Umum</h3>
+
+            <p>
+                Kenali gejala penyakit umum
+                dan cara penanganannya.
+            </p>
+
+            <a href="#penyakit" class="btn-card">
+                Lihat
+            </a>
+        </div>
+    </div>
+
+</section>
+
+<section id="nutrisi" class="detail-section">
+
+    <h2>Nutrisi & Makanan</h2>
+
+    <p>
+        Kucing membutuhkan makanan yang kaya protein
+        untuk menjaga kesehatan dan pertumbuhan tubuhnya.
+    </p>
+
+    <div class="detail-card">
+
+        <h3>Makanan yang Disarankan</h3>
+
+        <ul>
+            <li>Makanan khusus kucing sesuai usia</li>
+            <li>Daging ayam tanpa bumbu</li>
+            <li>Ikan yang sudah dimasak</li>
+            <li>Air minum bersih setiap hari</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>Makanan yang Harus Dihindari</h3>
+        <ul>
+            <li>Cokelat</li>
+            <li>Bawang merah dan bawang putih</li>
+            <li>Anggur dan kismis</li>
+            <li>Makanan tinggi garam</li>
+        </ul>
+    </div>
+
+</section>
+
+<section id="grooming" class="detail-section">
+
+    <h2>Kebersihan & Grooming</h2>
+
+    <p>
+        Menjaga kebersihan kucing sangat penting
+        untuk kesehatan kulit dan bulunya.
+    </p>
+
+    <div class="detail-card">
+
+        <h3>Perawatan yang Disarankan</h3>
+
+        <ul>
+            <li>Menyisir bulu 2-3 kali seminggu</li>
+            <li>Membersihkan telinga secara berkala</li>
+            <li>Memotong kuku jika terlalu panjang</li>
+            <li>Menyediakan tempat tidur yang bersih</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>Hal yang Perlu Diperhatikan</h3>
+        <ul>
+            <li>Jangan terlalu sering memandikan kucing</li>
+            <li>Gunakan sampo khusus kucing</li>
+            <li>Periksa adanya kutu atau jamur</li>
+            <li>Keringkan bulu setelah mandi</li>
+        </ul>
+    </div>
+
+</section>
+
+<section id="kesehatan" class="detail-section">
+
+    <h2>Kesehatan & Vaksinasi</h2>
+
+    <p>
+        Menjaga kesehatan kucing melalui vaksinasi,
+        pemeriksaan rutin, dan pola hidup sehat dapat
+        membantu mencegah berbagai penyakit berbahaya.
+    </p>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="syringe"></i>
+            Vaksin yang Disarankan
+        </h3>
+
+        <ul>
+            <li>Vaksin FVRCP untuk melindungi dari flu kucing.</li>
+            <li>Vaksin Rabies sesuai jadwal yang dianjurkan.</li>
+            <li>Vaksin FeLV untuk kucing yang sering berinteraksi dengan kucing lain.</li>
+            <li>Booster vaksin secara berkala sesuai rekomendasi dokter hewan.</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="stethoscope"></i>
+            Pemeriksaan Rutin
+        </h3>
+
+        <ul>
+            <li>Lakukan pemeriksaan kesehatan minimal 1 kali setiap tahun.</li>
+            <li>Periksa kondisi gigi, telinga, dan mata secara berkala.</li>
+            <li>Pantau berat badan untuk mencegah obesitas.</li>
+            <li>Konsultasikan perubahan perilaku yang tidak biasa.</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="heart-pulse"></i>
+            Tanda Kucing Sehat
+        </h3>
+        <ul>
+            <li>Nafsu makan dan minum baik.</li>
+            <li>Bulu bersih dan berkilau.</li>
+            <li>Aktif bermain dan bergerak.</li>
+            <li>Mata cerah serta tidak berair berlebihan.</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="shield-plus"></i>
+            Tips Menjaga Kesehatan
+        </h3>
+        <ul>
+            <li>Berikan makanan bernutrisi sesuai usia.</li>
+            <li>Sediakan air minum bersih setiap hari.</li>
+            <li>Jaga kebersihan kandang dan litter box.</li>
+            <li>Berikan waktu bermain untuk menjaga kesehatan fisik dan mental.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section id="penyakit" class="detail-section">
+
+    <h2>Penyakit Umum pada Kucing</h2>
+
+    <p>
+        Mengenali gejala penyakit sejak dini dapat membantu
+        kucing mendapatkan penanganan yang tepat dan
+        meningkatkan peluang pemulihan.
+    </p>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="virus"></i>
+            Flu Kucing
+        </h3>
+
+        <ul>
+            <li>Bersin terus-menerus</li>
+            <li>Mata dan hidung berair</li>
+            <li>Nafsu makan menurun</li>
+            <li>Tubuh terlihat lemas</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="shield-alert"></i>
+            Infeksi Jamur
+        </h3>
+
+        <ul>
+            <li>Kerontokan bulu pada area tertentu</li>
+            <li>Kulit kemerahan atau bersisik</li>
+            <li>Sering menggaruk tubuh</li>
+            <li>Muncul bercak melingkar pada kulit</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="pill"></i>
+            Gangguan Pencernaan
+        </h3>
+
+        <ul>
+            <li>Muntah berulang</li>
+            <li>Diare</li>
+            <li>Nafsu makan berkurang</li>
+            <li>Perut terlihat tidak nyaman</li>
+        </ul>
+
+    </div>
+
+    <div class="detail-card">
+
+        <h3>
+            <i data-lucide="stethoscope"></i>
+            Kapan Harus ke Dokter Hewan?
+        </h3>
+
+        <ul>
+            <li>Tidak makan lebih dari 24 jam</li>
+            <li>Kesulitan bernapas</li>
+            <li>Muntah atau diare berkepanjangan</li>
+            <li>Tubuh sangat lemas dan tidak aktif</li>
+        </ul>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script>
+    lucide.createIcons();
+</script>

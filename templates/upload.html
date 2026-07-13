@@ -1,38 +1,14 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Identifikasi Kucing</title>
+{% extends "base.html" %}
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body>
+{% block title %}
+Identifikasi Kucing
+{% endblock %}
 
-<nav>
-    <div class="logo">
-        <i data-lucide="paw-print"></i>
-        <span>PawMatch AI</span>
-    </div>
-
-    <ul>
-        <li><a href="/">Beranda</a></li>
-        <li><a href="/upload" class="active">Identifikasi</a></li>
-        <li><a href="#">Perawatan</a></li>
-        <li><a href="#">Artikel</a></li>
-    </ul>
-
-    <div class="nav-btn">
-        <a href="/login" class="login">Login</a>
-        <a href="/register" class="signup">Daftar</a>
-    </div>
-</nav>
+{% block content %}
 
 <div class="upload-container">
 
     <h1>🐱 Identifikasi Ras Kucing</h1>
-
     <p>
         Upload foto kucing untuk mengetahui
         ras dan rekomendasi perawatannya.
@@ -75,14 +51,11 @@ imageInput.addEventListener("change", function(){
     const file = this.files[0];
 
     if(file){
-
         preview.src = URL.createObjectURL(file);
-
     }
 
 });
 
 </script>
 
-</body>
-</html>
+{% endblock %}

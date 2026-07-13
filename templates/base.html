@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}PawMatch AI{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <i data-lucide="paw-print"></i>
+        <span>PawMatch AI</span>
+    </div>
+
+    <ul>
+        <li>
+    <a href="/"
+       class="{% if active_page == 'home' %}active{% endif %}">
+       Beranda
+    </a>
+</li>
+
+<li>
+    <a href="/upload"
+       class="{% if active_page == 'upload' %}active{% endif %}">
+       Identifikasi
+    </a>
+</li>
+
+<li>
+    <a href="/perawatan"
+       class="{% if active_page == 'perawatan' %}active{% endif %}">
+       Perawatan
+    </a>
+</li>
+
+<li>
+    <a href="/artikel"
+       class="{% if active_page == 'artikel' %}active{% endif %}">
+       Artikel
+    </a>
+</li>
+
+</nav>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

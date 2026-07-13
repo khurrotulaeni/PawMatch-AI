@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}
+Hasil Identifikasi
+{% endblock %}
+
+{% block content %}
+
+<div class="result-page">
+
+    <h1>🐱 Hasil Identifikasi</h1>
+
+    <div class="result-box">
+
+        <!-- KIRI -->
+        <div class="left">
+            <img src="/{{ image_path }}" alt="Foto Kucing">
+        </div>
+
+        <!-- KANAN -->
+        <div class="right">
+
+            {% if breed == "Bukan Kucing" %}
+
+                <h2 class="danger">❌ Gambar Bukan Kucing</h2>
+
+                <p>
+                Gambar yang Anda unggah bukan merupakan gambar kucing.
+                Silakan unggah foto kucing untuk melakukan identifikasi.
+                </p>
+
+            {% elif breed == "Ras Tidak Diketahui" %}
+
+                <h2 class="danger">⚠️ Ras Tidak Diketahui</h2>
+                <p>Maaf, sistem tidak dapat mengenali ras kucing pada gambar ini.</p>
+
+                <p><b>Confidence:</b> {{ confidence }}%</p>
+
+            {% else %}
+
+                <h2 class="breed">{{ breed }}</h2>
+
+                <p><b>Tingkat Keyakinan:</b> {{ confidence }}%</p>
+                <h3>📖 Informasi Ras</h3>
+
+                <div class="info">
+                    {{ cat_info | safe }}
+                </div>
+
+            {% endif %}
+
+            <a href="/upload" class="btn">🔄 Identifikasi Lagi</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

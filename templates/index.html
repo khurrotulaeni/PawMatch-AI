@@ -1,38 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cat Adoption AI</title>
+{% extends "base.html" %}
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-    <script src="https://unpkg.com/lucide@latest"></script>
+{% block title %}
+Beranda
+{% endblock %}
 
-</head>
-<body>
+{% block content %}
 
-    <!-- Navbar -->
-    <nav>
-    <div class="logo">
-        <i data-lucide="paw-print"></i>
-        <span>PawMatch AI</span>
-    </div>
+<section class="hero">
 
-    <ul>
-        <li><a href="#" class="active">Beranda</a></li>
-        <li><a href="/upload">Identifikasi</a></li>
-        <li><a href="#">Perawatan</a></li>
-        <li><a href="#">Artikel</a></li>
-    </ul>
-
-    <div class="nav-btn">
-        <a href="/login" class="login">Login</a>
-        <a href="/register" class="signup">Daftar</a>
-    </div>
-</nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
     <div class="hero-text">
         <h1>
             Kenali Ras Kucingmu dengan AI,
@@ -47,17 +22,17 @@
 
         <div class="hero-buttons">
             <a href="/upload" class="btn">Mulai Identifikasi</a>
-            <a href="#" class="btn-secondary">Pelajari Perawatan</a>
+            <a href="/perawatan" class="btn-secondary">Pelajari Perawatan</a>
         </div>
     </div>
 
-        <div class="hero-image">
-            <img src="{{ url_for('static', filename='img/cat.png') }}" alt="Cat">
-        </div>
+    <div class="hero-image">
+        <img src="{{ url_for('static', filename='img/cat.png') }}" alt="Cat">
+    </div>
 
-    </section>
+</section>
 
-    <section class="features">
+<section class="features">
 
     <div class="card">
         <div class="card-icon">
@@ -100,9 +75,5 @@
     </div>
 
 </section>
-<script>
-    lucide.createIcons();
-</script>
 
-</body>
-</html>
+{% endblock %}

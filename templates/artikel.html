@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block title %}
+Artikel - PawMatch AI
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+
+<section class="article-hero">
+
+    <span class="article-badge">
+        <i data-lucide="newspaper"></i>
+        Artikel PawMatch AI
+    </span>
+
+    <h1>
+        Semua yang Perlu Kamu Tahu
+        Tentang Kucing
+    </h1>
+
+    <p>
+        Dari tips kesehatan hingga panduan perawatan
+        harian untuk menjaga kucing tetap sehat dan bahagia.
+    </p>
+
+</section>
+
+<!-- ARTIKEL -->
+
+<section class="article-section">
+
+    <div class="section-title">
+
+        <h2>
+            <i data-lucide="newspaper"></i>
+            Artikel Pilihan
+        </h2>
+
+    </div>
+
+    <div class="article-grid">
+
+        <div class="article-card">
+
+            <img src="{{ url_for('static', filename='img/artikel1.png') }}">
+
+            <div class="article-content">
+
+                <h3>
+                    Cara Memandikan Kucing
+                    dengan Aman
+                </h3>
+
+                <p>
+                    Langkah memandikan kucing
+                    agar tetap nyaman.
+                </p>
+
+                <a href="#">
+                    Baca Selengkapnya
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="article-card">
+
+            <img src="{{ url_for('static', filename='img/artikel2.png') }}">
+
+            <div class="article-content">
+
+                <h3>
+                    Panduan Memberi Makan
+                    Kucing yang Tepat
+                </h3>
+
+                <p>
+                    Ketahui jenis makanan
+                    sesuai usia kucing.
+                </p>
+
+                <a href="#">
+                    Baca Selengkapnya
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="article-card">
+
+            <img src="{{ url_for('static', filename='img/artikel3.png') }}">
+
+            <div class="article-content">
+
+                <h3>
+                    Jadwal Vaksin Kucing
+                </h3>
+
+                <p>
+                    Panduan vaksin dari
+                    anak hingga dewasa.
+                </p>
+
+                <a href="#">
+                    Baca Selengkapnya
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}
